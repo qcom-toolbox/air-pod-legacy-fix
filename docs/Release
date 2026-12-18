@@ -1,0 +1,8 @@
+Origin: Pod Revive
+Label: Pod Revive
+Suite: stable
+Version: 1.0
+Codename: podrevive
+Architectures: iphoneos-arm
+Components: main
+Description: Pod Revive: new AirPods on old iOS. Apple said no, I asked Claude, he said sure.

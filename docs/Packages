@@ -1,0 +1,18 @@
+Package: com.qcom-toolbox.podrevive
+Version: 1.1.2
+Architecture: iphoneos-arm
+Maintainer: qcom-toolbox
+Installed-Size: 64
+Depends: mobilesubstrate, firmware (>= 9.0)
+Filename: debs/com.qcom-toolbox.podrevive_1.1.2_iphoneos-arm.deb
+Size: 6708
+MD5sum: d4d3909a01667e32025aa4ee8eb9d73c
+SHA1: b53e1bd30308569e9e1f314b29094120b576b1cc
+SHA256: f0b520e4497dcef51f4973574820798ec6a78b07a99838f49b9a67ff1dea7f98
+Section: Tweaks
+Homepage: https://github.com/qcom-toolbox/air-pod-legacy-fix
+Description: Makes new AirPods (AirPods 4 and friends) actually work on old 32-bit iOS 9 devices. Fixes the "connects, then disconnects after ~30 seconds" bug.
+Author: qcom-toolbox
+Depiction: https://qcom-toolbox.github.io/air-pod-legacy-fix/
+Name: Pod Revive
+

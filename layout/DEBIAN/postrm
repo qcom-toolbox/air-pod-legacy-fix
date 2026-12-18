@@ -1,0 +1,4 @@
+#!/bin/sh
+# on uninstall only: drop the injected copy from the running Bluetooth service
+case "$1" in remove|purge) killall BTServer 2>/dev/null ;; esac
+exit 0

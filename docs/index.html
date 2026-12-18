@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Pod Revive</title>
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  * { -webkit-box-sizing: border-box; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: #efeff4; color: #000;
+    font: 17px/1.3 -apple-system, "SF UI Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  a { color: #007aff; text-decoration: none; }
+
+  /* navigation bar */
+  .nav {
+    position: -webkit-sticky; position: sticky; top: 0; z-index: 5;
+    height: 44px; line-height: 44px; text-align: center;
+    background: rgba(247,247,247,.94);
+    -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+    border-bottom: .5px solid #b2b2b2; font-weight: 600;
+  }
+
+  .page { max-width: 640px; margin: 0 auto; padding-bottom: 40px; }
+
+  /* header */
+  .head { padding: 22px 16px 6px; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; }
+  .head img { width: 76px; height: 76px; margin-right: 15px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  .head .info { -webkit-box-flex: 1; -webkit-flex: 1; flex: 1; }
+  .head h1 { margin: 0; font-size: 22px; font-weight: 600; }
+  .head .by { color: #8e8e93; font-size: 15px; margin-top: 2px; }
+  .head .tag { font-size: 14px; color: #3c3c3c; margin-top: 4px; font-style: italic; }
+
+  /* iOS 10 App Store style outlined button */
+  .get {
+    display: inline-block; margin-top: 8px; padding: 3px 14px; min-width: 70px; text-align: center;
+    border: 1px solid #007aff; border-radius: 4px; color: #007aff;
+    font-size: 14px; font-weight: 600; letter-spacing: .3px; text-transform: uppercase;
+  }
+  .get:active { background: #007aff; color: #fff; }
+  a.cell.action { -webkit-box-pack: center; -webkit-justify-content: center; justify-content: center; color: #007aff; }
+  a.cell.action:after { display: none; }
+
+  /* grouped table views */
+  .hdr { padding: 26px 16px 7px; font-size: 13px; color: #6d6d72; text-transform: uppercase; letter-spacing: -.08px; }
+  .ftr { padding: 7px 16px 0; font-size: 13px; color: #6d6d72; }
+  .group { background: #fff; border-top: .5px solid #c8c7cc; border-bottom: .5px solid #c8c7cc; }
+  .cell { position: relative; padding: 11px 16px; min-height: 44px; display: -webkit-box; display: -webkit-flex; display: flex; -webkit-box-align: center; -webkit-align-items: center; align-items: center; }
+  .cell + .cell:before { content: ""; position: absolute; top: 0; left: 16px; right: 0; border-top: .5px solid #c8c7cc; }
+  .cell .k { -webkit-box-flex: 1; -webkit-flex: 1; flex: 1; }
+  .cell .v { color: #8e8e93; text-align: right; margin-left: 10px; }
+  .cell .sub { font-size: 14px; color: #6d6d72; }
+  a.cell { color: #000; }
+  a.cell:after { content: ""; width: 8px; height: 8px; margin-left: 10px; border-top: 2px solid #c7c7cc; border-right: 2px solid #c7c7cc;
+                 -webkit-transform: rotate(45deg); transform: rotate(45deg); }
+  a.cell:active { background: #d9d9d9; }
+  .text { padding: 11px 16px; font-size: 15px; line-height: 1.45; }
+  .text p { margin: 0 0 8px; } .text p:last-child { margin: 0; }
+  .num { display: inline-block; width: 22px; height: 22px; line-height: 22px; border-radius: 11px; background: #007aff; color: #fff;
+         font-size: 13px; font-weight: 600; text-align: center; margin-right: 12px; -webkit-flex-shrink: 0; flex-shrink: 0; }
+  code { font: 14px Menlo, Courier, monospace; background: #f2f2f7; border-radius: 4px; padding: 1px 4px; word-break: break-all;
+         -webkit-user-select: all; user-select: all; }
+  .foot { text-align: center; color: #8e8e93; font-size: 13px; padding: 30px 16px 0; }
+</style>
+</head>
+<body>
+<div class="nav">Pod Revive</div>
+<div class="page">
+
+  <div class="head">
+    <img src="icon.png" alt="">
+    <div class="info">
+      <h1>Pod Revive</h1>
+      <div class="by">qcom-toolbox &middot; Tweaks</div>
+      <div class="tag">&ldquo;Apple said no, I asked Claude, he said sure.&rdquo;</div>
+      <a class="get" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://qcom-toolbox.github.io/air-pod-legacy-fix/">Add</a>
+    </div>
+  </div>
+
+  <div class="hdr">&nbsp;</div>
+  <div class="group">
+    <a class="cell action" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://qcom-toolbox.github.io/air-pod-legacy-fix/">Add Source to Cydia</a>
+  </div>
+  <div class="ftr">Open this page in Safari on your jailbroken device.</div>
+
+  <div class="hdr">Description</div>
+  <div class="group"><div class="text">
+    <p>Makes new AirPods (AirPods&nbsp;4 and friends) actually work on old 32-bit iOS&nbsp;9 devices.</p>
+    <p>No more &ldquo;connects, then disconnects after 30 seconds&rdquo;. No settings, no respring: install, connect, press play.</p>
+  </div></div>
+
+  <div class="hdr">What it fixes</div>
+  <div class="group">
+    <div class="cell"><div class="k"><b>Audio timestamps</b><br><span class="sub">iOS 9 stamps audio in milliseconds instead of samples, so new AirPods go silent and drop.</span></div></div>
+    <div class="cell"><div class="k"><b>Apple handshake</b><br><span class="sub">Answers the AirPods like a basic phone, so they stop waiting for iPhone-only features.</span></div></div>
+    <div class="cell"><div class="k"><b>AAC audio</b><br><span class="sub">The timestamp fix covers AAC too, so you get Apple's higher-quality codec.</span></div></div>
+  </div>
+
+  <div class="hdr">Manual install</div>
+  <div class="group">
+    <div class="cell"><span class="num">1</span><div class="k">Cydia &rarr; Sources &rarr; Edit &rarr; Add</div></div>
+    <div class="cell"><span class="num">2</span><div class="k"><code>https://qcom-toolbox.github.io/air-pod-legacy-fix/</code></div></div>
+    <div class="cell"><span class="num">3</span><div class="k">Install <b>Pod Revive</b></div></div>
+  </div>
+  <div class="ftr">Or download the .deb below and open it in iFile or Filza.</div>
+
+  <div class="hdr">Information</div>
+  <div class="group">
+    <div class="cell"><div class="k">Version</div><div class="v">1.1.2</div></div>
+    <div class="cell"><div class="k">Compatibility</div><div class="v">iOS 9.3.5</div></div>
+    <div class="cell"><div class="k">Tested on</div><div class="v">iPod touch 5, AirPods 4</div></div>
+    <div class="cell"><div class="k">Requires</div><div class="v">Cydia Substrate</div></div>
+    <div class="cell"><div class="k">Price</div><div class="v">Free</div></div>
+  </div>
+  <div class="ftr">On other iOS versions the code hooks are skipped safely and only the handshake fix applies.</div>
+
+  <div class="hdr">Links</div>
+  <div class="group">
+    <a class="cell" href="https://github.com/qcom-toolbox/air-pod-legacy-fix/releases/latest"><div class="k">Download .deb</div></a>
+    <a class="cell" href="https://github.com/qcom-toolbox/air-pod-legacy-fix"><div class="k">Source code</div></a>
+    <a class="cell" href="https://github.com/qcom-toolbox/air-pod-legacy-fix/issues"><div class="k">Report a problem</div></a>
+  </div>
+
+  <div class="foot">GPL-3.0 License &middot; Not affiliated with Apple.</div>
+</div>
+</body>
+</html>

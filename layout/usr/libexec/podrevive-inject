@@ -1,0 +1,16 @@
+#!/bin/sh
+# Re-inject PodRevive into BTServer whenever it (re)starts.
+# Needed on jailbreaks (e.g. iocaste) where Substrate doesn't inject into
+# entitled system daemons at launch; cynject attaches at runtime instead.
+DYLIB=/Library/MobileSubstrate/DynamicLibraries/PodRevive.dylib
+last=""
+while true; do
+    pid=$(launchctl list | grep -E "[[:space:]]com\.apple\.BTServer$" | sed "s/[^0-9].*//")
+    if [ -n "$pid" ] && [ "$pid" != "$last" ]; then
+        sleep 1    # let BTServer finish loading its own images
+        if cynject "$pid" "$DYLIB" >/dev/null 2>&1; then
+            last=$pid
+        fi
+    fi
+    sleep 3
+done

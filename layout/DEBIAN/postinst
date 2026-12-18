@@ -1,0 +1,8 @@
+#!/bin/sh
+chown root:wheel /Library/LaunchDaemons/com.qcom-toolbox.podrevive.plist
+chmod 644 /Library/LaunchDaemons/com.qcom-toolbox.podrevive.plist
+launchctl unload /Library/LaunchDaemons/com.qcom-toolbox.podrevive.plist 2>/dev/null
+# restart BTServer so it gets a fresh, single injection
+killall BTServer 2>/dev/null
+launchctl load /Library/LaunchDaemons/com.qcom-toolbox.podrevive.plist
+exit 0
